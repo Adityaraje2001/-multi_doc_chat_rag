@@ -1,0 +1,6 @@
+{"timestamp": "2026-04-03T09:59:27.520668Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-04-03T09:59:27.521088Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"OPENAI_API_KEY": "sk-or-..."}, "timestamp": "2026-04-03T09:59:27.521361Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2026-04-03T09:59:27.523417Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20260403_152927_c064cccb", "temp_dir": "data\\session_20260403_152927_c064cccb", "faiss_dir": "faiss_index\\session_20260403_152927_c064cccb", "sessionized": true, "timestamp": "2026-04-03T09:59:27.525384Z", "level": "info", "event": "ChatIngestor initialized"}
+{"error": "name 'save_uploaded_files' is not defined", "timestamp": "2026-04-03T09:59:27.525872Z", "level": "error", "event": "Failed to build retriever"}

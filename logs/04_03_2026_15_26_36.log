@@ -1,0 +1,5 @@
+{"timestamp": "2026-04-03T09:56:36.371716Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-04-03T09:56:36.372026Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"OPENAI_API_KEY": "sk-or-..."}, "timestamp": "2026-04-03T09:56:36.372276Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2026-04-03T09:56:36.374210Z", "level": "info", "event": "YAML config loaded"}
+{"error": "name 'datetime' is not defined", "timestamp": "2026-04-03T09:56:36.374450Z", "level": "error", "event": "Failed to initialize ChatIngestor"}

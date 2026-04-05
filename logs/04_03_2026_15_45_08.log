@@ -1,0 +1,8 @@
+{"timestamp": "2026-04-03T10:15:08.472440Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-04-03T10:15:08.472826Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"OPENAI_API_KEY": "sk-or-..."}, "timestamp": "2026-04-03T10:15:08.473032Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2026-04-03T10:15:08.474689Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20260403_154508_73a69469", "temp_dir": "data\\session_20260403_154508_73a69469", "faiss_dir": "faiss_index\\session_20260403_154508_73a69469", "sessionized": true, "timestamp": "2026-04-03T10:15:08.475925Z", "level": "info", "event": "ChatIngestor initialized"}
+{"filename": "file", "timestamp": "2026-04-03T10:15:08.476461Z", "level": "warning", "event": "Unsupported file skipped"}
+{"count": 0, "timestamp": "2026-04-03T10:15:08.476653Z", "level": "info", "event": "Documents loaded"}
+{"error": "No valid documents loaded", "timestamp": "2026-04-03T10:15:08.476920Z", "level": "error", "event": "Failed to build retriever"}

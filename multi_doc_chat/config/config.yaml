@@ -1,0 +1,17 @@
+embedding_model:
+  provider: "huggingface"
+  model_name: "all-MiniLM-L6-v2"
+
+retriever:
+  top_k: 10
+  search_type: "mmr"  # Options: "similarity", "mmr", "similarity_score_threshold"
+  # MMR (Maximal Marginal Relevance) parameters for diverse results
+  fetch_k: 20  # Number of documents to fetch before MMR re-ranking (should be > top_k)
+  lambda_mult: 0.5  # Diversity vs relevance (0=max diversity, 1=max relevance)
+llm:
+  openrouter:
+    provider: "openrouter"
+    base_url: "https://openrouter.ai/api/v1"
+    model_name: "nvidia/nemotron-3-super-120b-a12b:free"
+    temperature: 0
+    max_output_tokens: 1500

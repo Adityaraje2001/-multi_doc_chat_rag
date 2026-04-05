@@ -1,0 +1,8 @@
+{"timestamp": "2026-04-03T10:34:39.951452Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-04-03T10:34:39.951839Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"OPENAI_API_KEY": "sk-or-..."}, "timestamp": "2026-04-03T10:34:39.952074Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2026-04-03T10:34:39.953671Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "openrouter", "model": "nvidia/nemotron-3-super-120b-a12b:free", "timestamp": "2026-04-03T10:34:39.953903Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "abc", "timestamp": "2026-04-03T10:34:40.899651Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "abc", "timestamp": "2026-04-03T10:34:40.899957Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"error": "FAISS index directory not found: faiss_index/abc", "timestamp": "2026-04-03T10:34:40.900234Z", "level": "error", "event": "Failed to load retriever from FAISS"}
